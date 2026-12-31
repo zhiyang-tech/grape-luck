@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 226">
+<defs>
+<radialGradient id="g" cx=".34" cy=".2" r=".85"><stop stop-color="#cb9aff"/><stop offset=".67" stop-color="#a367f5"/><stop offset="1" stop-color="#7842c9"/></radialGradient>
+<g id="b"><circle r="36" fill="url(#g)" stroke="#351753" stroke-width="4"/><ellipse cx="-16" cy="-13" rx="10" ry="5.7" transform="rotate(-40 -16 -13)" fill="#f3daff"/></g>
+</defs>
+<g stroke="#351753" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#a7d751" d="M115 67Q123 42 103 17Q99 9 112 8Q129 9 128 62"/>
+<path fill="#c5f76b" d="M122 51Q133 5 193 19Q170 70 122 51Z"/>
+<path d="M123 51L162 33" fill="none"/>
+<path d="M43 114Q18 142 10 104M195 113Q226 139 231 99" fill="none" stroke-width="6"/>
+<path fill="#ff91bf" d="M16 85C4 80 1 93 15 103C35 97 31 81 16 85ZM219 72C211 59 196 75 221 89C242 65 222 61 219 72"/>
+</g>
+<use href="#b" x="120" y="181"/><use href="#b" x="91" y="137"/><use href="#b" x="151" y="137"/>
+<use href="#b" x="61" y="89"/><use href="#b" x="179" y="89"/>
+<use href="#b" x="120" y="80"/>
+<use href="#b" transform="translate(120 115) scale(1.23)"/>
+<g fill="#301540"><ellipse cx="101" cy="112" rx="5.7" ry="9"/><ellipse cx="139" cy="112" rx="5.7" ry="9"/>
+<path d="M108 121Q120 124 132 121C132 144 108 144 108 121Z"/></g>
+<g fill="#ff93bf"><ellipse cx="92" cy="124" rx="8" ry="5"/><ellipse cx="148" cy="124" rx="8" ry="5"/><path d="M112 132Q120 126 128 132Q120 142 112 132"/></g>
+<circle fill="white" r="2" cx="100" cy="109"/><circle fill="white" r="2" cx="138" cy="109"/>
+</svg>
